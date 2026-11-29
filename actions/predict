@@ -15,7 +15,6 @@
 #   baseline   show the highest daily value guaranteed every day
 #   recovery   estimate days to return to the historical mean
 #
-# Dependencies: Python standard library only.
 
 import math
 import os

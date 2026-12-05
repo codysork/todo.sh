@@ -244,3 +244,14 @@ and direct invocation (`./actions/<name> <name> ...`). Keep actions executable
 (`chmod +x`). Do not commit generated files or task data; commit messages in
 this repo are short and past tense ("Added ...", "Adjusted ...", "Fixed ...").
 
+<!-- AI-generated documentation (not reviewed by a human) -->
+## Agent skills
+
+### Issue tracker
+
+Issues and specs are tracked as GitHub Issues in `codysork/todo.txt` via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+

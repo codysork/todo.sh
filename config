@@ -153,9 +153,9 @@ ls @Routine:chores,
 today,
 ls due,
 schedule,
-ls @Waiting,
 ls @Computer,
 ls @Home,
+ls @Waiting,
 ls @Idea,
 "
 export TODO_OVERVIEW_SHOW_REMAINING_TASKS=true # Shows all tasks not shown in the commands at the bottom of the overview

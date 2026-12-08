@@ -157,6 +157,7 @@ ls @Computer,
 ls @Home,
 ls @Waiting,
 ls @Idea,
+ls @Sleeping,
 "
 export TODO_OVERVIEW_SHOW_REMAINING_TASKS=true # Shows all tasks not shown in the commands at the bottom of the overview
 export TODO_OVERVIEW_DUPLICATE_TASKS=false # Prevents the same task from being shown as you go down the list

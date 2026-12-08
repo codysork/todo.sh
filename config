@@ -58,18 +58,24 @@ export DEFAULT='\\033[0m'
 
 # Priority Color Code
 # --------------------
-# Priority A: Urgent, important, and needs to be done now
+# Priority A: Urgent, important, and immediate
 export PRI_A=$PINK        
-# Priority B: Urgent and important, but 
+# Priority B: Urgent and important, but not immediate
 export PRI_B=$YELLOW     
-# Priority C: Important, but either ongoing, recurring, or not urgent
+# Priority C: Important, but not urgent
 export PRI_C=$GREEN
-# Priority D: Not priority, but needs to be done eventually
+# Priority D: Doesn't have to be done, but I want to do it soon
 export PRI_D=$LIGHT_BLUE
-# Priority E: Not priority, and it doesn't really need to be done
+# Priority E: Doesn't have to be done, but I want to do it eventually
 export PRI_E=$WHITE
-# Priority W: Waiting 
-export PRI_W=$LIGHT_GREY
+# Priority M: Maybe (I'm considering it) 
+export PRI_M=$LIGHT_GREY
+# Priority U: Uncertain or unspecified
+export PRI_U=$WHITE
+# Priority X: Extra (done for fun or whimsy)
+export PRI_X=$LIGHT_BLUE
+# Priority Z: Sleeping on it
+export PRI_Z=$LIGHT_GREY
 
 # There is highlighting for tasks that have been done,
 # but haven't been archived yet.
@@ -155,6 +161,7 @@ ls due,
 schedule,
 ls @Computer,
 ls @Home,
+ls @DayOff,
 ls @Waiting,
 ls @Idea,
 ls @Sleeping,
